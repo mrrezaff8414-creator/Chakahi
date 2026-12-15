@@ -1,0 +1,6 @@
+{
+  "name": "بازی منچ حرفه‌ای",
+  "description": "یک بازی منچ (Ludo) کامل، حرفه‌ای، زیبا و کاملاً تعاملی با هوش مصنوعی و بازی ۲ تا ۴ نفره به همراه قوانین استاندارد و جلوه‌های صوتی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
